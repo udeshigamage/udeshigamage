@@ -18,7 +18,7 @@
 - 📫 Reach me:  
   ✉️ udeshigamage92@gmail.com  
   🔗 LinkedIn: https://www.linkedin.com/in/udeshi-gamage-606223267/  
-  🌐 Portfolio: https://portfolio-udeshigamage92.vercel.app/  
+  🌐 Portfolio: https://udeshi-gamage-new-portfolio.vercel.app/ 
 
 ---
 
